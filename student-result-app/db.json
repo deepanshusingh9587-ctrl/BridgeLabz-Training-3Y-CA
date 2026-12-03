@@ -1,0 +1,12 @@
+{
+  "students": [
+    {
+      "name": "Deepanshu Singh",
+      "section": "3CA",
+      "marks": 29,
+      "grade": "A",
+      "id": "yyZBOVD7IZU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
